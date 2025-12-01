@@ -9,7 +9,7 @@ jobs:
 
   build-focal:
 
-    runs-on: ubuntu-20.04
+    runs-on: act-fast
 
     steps:
     - uses: actions/checkout@v3
