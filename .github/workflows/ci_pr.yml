@@ -9,7 +9,7 @@ jobs:
 
   build-focal:
 
-    runs-on: ubuntu-latest
+    runs-on: act-fast
 
     steps:
     - uses: actions/checkout@v3
